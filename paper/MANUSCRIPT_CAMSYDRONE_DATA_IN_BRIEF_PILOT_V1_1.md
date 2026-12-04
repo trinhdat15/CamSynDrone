@@ -23,7 +23,7 @@ This data article presents CamSynDrone, a temporal video resource for small aeri
 | Release object | `CamSynDrone-v1.1-video-gt-pilot16`; 16 episodes, 20562 frames, 24687 target records |
 | Modalities | 10 RGB-proxy and 6 IR-proxy episodes; weather is not encoded |
 | Target sets | 15 drone-only and 1 drone-plus-bird pilot episodes |
-| Data accessibility | [TO FILL: repository URL and DOI after deposit] |
+| Data accessibility | Documentation and release metadata: https://github.com/trinhdat15/CamSynDrone. Pilot video package: [TO FILL: external repository URL and DOI after deposit]. |
 | Data licence | CC BY 4.0 for CamSynDrone release files, subject to final repository notice |
 
 ## Value of the Data
@@ -108,7 +108,7 @@ The public build removes source timestamp text, network endpoints, site/camera i
 
 ## 10. Data availability
 
-The `CamSynDrone-v1.1-video-gt-pilot16` package is intended for public deposit. [TO FILL before submission: repository URL, version DOI, concept DOI if available, retention policy URL and contact email.] Renderer code, private calibration, source RTSP recordings and internal ID maps are not part of the release.
+The GitHub repository at https://github.com/trinhdat15/CamSynDrone provides the manuscript, schema, manifests, checksums and release documentation. The video/annotation package is intended for a separate data deposit; [TO FILL before submission: external repository URL, version DOI, concept DOI if available, retention policy URL and contact email]. Until that deposit is complete, the GitHub repository must not be treated as the downloadable media release. Renderer code, private calibration, source RTSP recordings and internal ID maps are not part of the release.
 
 ## References
 

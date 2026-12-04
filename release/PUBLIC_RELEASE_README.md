@@ -1,6 +1,6 @@
 # CamSynDrone CamSynDrone-v1.1-video-gt-pilot16
 
-This is a **video + frame-level synthetic ground-truth pilot** with 16 episodes, 20562 decoded frames and 24687 renderer target records. The episodes use two anonymous camera-view groups and 16 anonymous background/modality groups.
+This describes a **video + frame-level synthetic ground-truth pilot** with 16 episodes, 20562 decoded frames and 24687 renderer target records. The episodes use two anonymous camera-view groups and 16 anonymous background/modality groups. This GitHub repository contains the release metadata and documentation; the video/annotation files listed below are distributed through the external data deposit, not committed to Git.
 
 ## Scope
 
@@ -28,4 +28,4 @@ public_release/
     └── episode_metadata.json
 ```
 
-Run `../validate_release.py` to reproduce validation. This is not a detector-in-loop or real-data performance benchmark.
+Run the release validator against a downloaded external package to reproduce validation. The checksum file covers that package. This is not a detector-in-loop or real-data performance benchmark.
