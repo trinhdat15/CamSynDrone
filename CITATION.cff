@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "CamSynDrone: Native-Resolution Synthetic Drone Episodes with Frame-Level Ground Truth"
+message: "If you use this pilot release, cite the release tag and its DOI when available."
+type: dataset
+version: "v1.1-video-gt-pilot16"
+authors:
+  - family-names: Kien
+    given-names: Thai Doan
+  - family-names: Hung
+    given-names: Nguyen Manh
+  - family-names: Dat
+    given-names: Trinh Tien
+license: CC-BY-4.0
+repository-code: "https://github.com/trinhdat15/CamSynDrone"
+abstract: "A native-resolution synthetic video and frame-level ground-truth pilot for small aerial-object detection research on camera-stream backgrounds."

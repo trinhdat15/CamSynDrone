@@ -1,0 +1,31 @@
+{
+  "schema_version": "CamSynDrone-1.1",
+  "episode_manifest": {
+    "required_fields": [
+      "release_id", "episode_id", "split", "camera_view_group", "modality",
+      "trajectory_family", "difficulty", "seed", "fps", "width", "height",
+      "frames", "video_path", "annotation_path", "scenario_path",
+      "video_sha256", "annotation_sha256", "scenario_sha256",
+      "episode_metadata_path", "media_contract", "zoom_contract"
+    ]
+  },
+  "annotation_frame": {
+    "required_fields": ["frame_idx", "t_capture_s", "gt"],
+    "gt_is_list": true
+  },
+  "target_gt": {
+    "required_fields": [
+      "target_id", "kind", "bbox_xywh_native", "visible", "in_view",
+      "occluded", "visibility_source", "synthetic"
+    ],
+    "bbox_units": "pixels in the 2592x1944 native frame",
+    "identity_scope": "episode-local target_id"
+  },
+  "scenario": {
+    "required_fields": [
+      "release_id", "episode_id", "family", "difficulty", "seed",
+      "duration_s", "fps_nominal", "frame_size_px", "targets", "zoom"
+    ],
+    "zoom_contract": "factor=1.0; mode=fixed_native_nozoom"
+  }
+}

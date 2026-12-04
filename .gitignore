@@ -1,0 +1,16 @@
+# Never commit media or internal artifacts to this documentation repository.
+*.mp4
+*.mkv
+*.zip
+*.tar
+*.tgz
+*.pt
+*.onnx
+*.rknn
+*.npz
+.env
+tokens*
+credentials*
+.work/
+internal/
+source_cache/

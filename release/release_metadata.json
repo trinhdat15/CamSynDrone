@@ -1,0 +1,27 @@
+{
+  "release_id": "CamSynDrone-v1.1-video-gt-pilot16",
+  "episodes": 16,
+  "frames": 20562,
+  "target_gt_records": 24687,
+  "split_counts": {
+    "train": 12,
+    "validation": 1,
+    "test": 3
+  },
+  "camera_view_group_counts": {
+    "view_01": 5,
+    "view_02": 11
+  },
+  "modality_counts": {
+    "ir": 6,
+    "rgb": 10
+  },
+  "weather": "NOT_VERIFIED: no structured weather field in source registry",
+  "detector_in_loop": false,
+  "tracker_in_loop": false,
+  "zoom": "fixed native 1x; no ePTZ crop or optical zoom",
+  "background": "archived RTSP main-stream H.264; current build replays local archive, not live RTSP",
+  "visible_target_gt_records": 24312,
+  "frames_with_visible_target": 20197,
+  "exact_counts_source": "public_release annotations.jsonl"
+}
